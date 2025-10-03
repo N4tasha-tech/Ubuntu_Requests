@@ -2,17 +2,17 @@
 A Python tool for downloading images from the web, which focuses on safety, duplicate prevention, and clean file handling.
 
 ## Features
-## Duplicate prevention ##
+# Duplicate prevention #
   Uses SHA-256 content hashing to prevent saving the exact same image content multiple times.
-## Safety limits ##
+# Safety limits #
 Enforces a maximum file size ( default 10 mb ) and uses a reasonable request timeout.
- ## Content filtering ##
+ # Content filtering #
  Checks the http content type header, only proceeding if it indicates an image (e.g., image/jpeg, image/png).
- ## Safe filenames ##
+ # Safe filenames #
  Sanitizes filenames from the URL path and falls back to a hostname + timestamp pattern when a name isn't available.
- ## Extension Guessing ##
+ # Extension Guessing #
 Uses content-type information to ensure downloaded files have the correct extension.
-## Respectful Downloading ##
+# Respectful Downloading #
 Uses streaming to handle large files efficiently and identifies itself with a custom user-agent.
 
 ## How to run
